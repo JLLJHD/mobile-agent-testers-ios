@@ -35,6 +35,8 @@ Multiplatform, Capacitor and .NET MAUI.
 GitHub's runners are free for public repos. You only pay for the model, with your
 Claude subscription or API key: about $0.15 to $0.55 per phone in [these runs](docs/runs/).
 
+To test an installed iOS Simulator app with your current Codex chat on a Mac, use the local session helper. [Local setup (简体中文)](i18n/zh-CN/README.md#在-mac-上用当前-codex-对话测试-ios)
+
 ## Quick start
 
 ```bash

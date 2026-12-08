@@ -35,6 +35,18 @@
 公开仓库使用 GitHub 的运行器是免费的。你只需要为模型付费，用你的 Claude 订阅或 API key：
 在[这几次运行](../../docs/runs/)中，每台手机大约 0.15 到 0.55 美元。
 
+## 在 Mac 上用当前 Codex 对话测试 iOS
+
+这个仓库提供了本机入口。由当前 Codex 对话查看截图、选择下一步，再通过 Xcode 模拟器操作应用。可以跳过下方 GitHub Actions 的 `setup.sh`。
+
+先在模拟器安装待测的 Simulator 版应用。终端需要能运行 `xcrun`、`axe` 以及可以导入 Pillow 的 `python3`。用 `xcrun simctl list devices available` 查到目标模拟器的 UDID，然后在仓库根目录执行以下命令，替换引号里的 UDID。
+
+```bash
+bash scripts/ios/local_session.sh '模拟器的UDID' com.example.tinytodo clara start
+```
+
+把同一条命令末尾的 `start` 换成 `screen` 可查看当前界面，`tap X Y` 可点按，`type "文字"` 可输入文字。每次操作都会返回截图路径与可点击坐标。可以直接让 Codex 接着测试注册、新增待办、搜索和重启流程。截图保存在本机的 `runs/local-codex/` 下。
+
 ## 快速开始
 
 ```bash
